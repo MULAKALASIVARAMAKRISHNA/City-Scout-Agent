@@ -1,0 +1,12 @@
+.env
+logs/*.jsonl
+data/cache/
+data/bookings.json
+exports/
+__pycache__/
+
+data/memory.db
+data/memory.db.migrated
+data/memory_qdrant/
+data/checkpoints.db*
+data/models/

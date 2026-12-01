@@ -1,0 +1,9 @@
+qdrant-client==1.20.0
+langgraph-checkpoint-sqlite>=2.0.10,<3
+langgraph==1.0.0
+# langgraph-checkpoint-sqlite==3.0.0
+# optional: only needed for EMBED_PROVIDER=local (free local embeddings; model downloads once on first use)
+fastembed==0.9.1
+# optional: only needed for Arize Phoenix tracing (PHOENIX_COLLECTOR_ENDPOINT); both pins must match
+opentelemetry-sdk==1.39.0
+opentelemetry-exporter-otlp-proto-http==1.39.0
